@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: 'Vazirmatn', sans-serif;
+  background: #f5f7fa;
+  color: #222;
+}
+
+.header {
+  background: #1e293b;
+  color: #fff;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: #1e40af;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #e5e7eb;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.nav a {
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.nav a:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+.footer {
+  background: #1e293b;
+  color: #fff;
+  padding: 20px;
+  margin-top: 40px;
+}
